@@ -15,27 +15,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
+
 <body>
 
-<header class="site-header">
+<header>
 
-    <nav aria-label="Main navigation">
+    <nav>
 
-        <a class="logo" href="index.html">
-            SAMIR.KC
-        </a>
+        <h2>SAMIR.KC</h2>
 
-        <button class="menu-toggle"
-                type="button"
-                onclick="document.getElementById('site-menu').classList.toggle('show')">
-            ☰
-        </button>
-
-        <ul class="nav-links" id="site-menu">
-
-            <li>
-                <a href="index.html">Home</a>
-            </li>
+        <ul>
+            <li><a href="index.html">Home</a></li>
 
             <li>
                 <a class="active" href="project.html">
@@ -44,15 +34,21 @@
             </li>
 
             <li>
-                <a href="skills.html">Skills</a>
+                <a href="skills.html">
+                    Skills
+                </a>
             </li>
 
             <li>
-                <a href="blog.html">Blog</a>
+                <a href="blog.html">
+                    Blog
+                </a>
             </li>
 
             <li>
-                <a href="contact.html">Contact</a>
+                <a href="contact.html">
+                    Contact
+                </a>
             </li>
 
             <li>
@@ -60,7 +56,6 @@
                     Site Report
                 </a>
             </li>
-
         </ul>
 
     </nav>
@@ -70,136 +65,117 @@
 
 <main class="projects">
 
-    <section class="project-intro">
+    <h1>My Projects</h1>
 
-        <p>MY WORK</p>
-
-        <h1>My Projects</h1>
-
-        <p>
-            Here are some of the projects and practical work
-            I have completed during my computing studies.
-        </p>
-
-    </section>
+    <p class="project-intro">
+        Some of the projects and practical work I have
+        completed during my computing studies.
+    </p>
 
 
-    <section class="project-grid">
+    <table class="project-table">
+
+        <thead>
+
+            <tr>
+                <th>Project</th>
+                <th>Description</th>
+            </tr>
+
+        </thead>
 
 
-        <article class="project-card project-large">
+        <tbody>
 
-            <div class="project-image">
-                WEB
-            </div>
+            <tr>
 
-            <div class="project-content">
+                <td>
+                    Portfolio Website
+                </td>
 
-                <h2>Portfolio Website</h2>
+                <td>
+                    A personal responsive website created using
+                    HTML and CSS. It contains my projects,
+                    skills, blog and contact information.
+                </td>
 
-                <p>
-                    A responsive personal portfolio created
-                    using HTML and CSS. It contains multiple
-                    pages including projects, skills, blog,
-                    contact and site report.
-                </p>
-
-                <p class="technology">
-                    HTML • CSS • GitHub
-                </p>
-
-            </div>
-
-        </article>
+            </tr>
 
 
-        <article class="project-card">
+            <tr>
 
-            <div class="project-image">
-                PYTHON
-            </div>
+                <td>
+                    Product Price Analysis
+                </td>
 
-            <div class="project-content">
+                <td>
+                    A Python project used to store product
+                    information and analyse product prices
+                    using NumPy.
+                </td>
 
-                <h2>Product Price Analysis</h2>
-
-                <p>
-                    A Python project that stores product
-                    information and calculates product prices.
-                </p>
-
-                <p class="technology">
-                    Python • NumPy
-                </p>
-
-            </div>
-
-        </article>
+            </tr>
 
 
-        <article class="project-card">
+            <tr>
 
-            <div class="project-image">
-                SOFTWARE
-            </div>
+                <td>
+                    Zoo Management System
+                </td>
 
-            <div class="project-content">
-
-                <h2>Zoo Management System</h2>
-
-                <p>
+                <td>
                     A software engineering project involving
                     system requirements, database planning
-                    and interface design.
-                </p>
+                    and system design.
+                </td>
 
-                <p class="technology">
-                    Software Engineering • Database
-                </p>
-
-            </div>
-
-        </article>
+            </tr>
 
 
-        <article class="project-card project-wide">
+            <tr>
 
-            <div class="project-image">
-                NETWORKING
-            </div>
+                <td>
+                    Networking Practical Work
+                </td>
 
-            <div class="project-content">
-
-                <h2>Networking Practical Work</h2>
-
-                <p>
-                    Practical study covering network elements,
+                <td>
+                    Practical work covering network elements,
                     transmission media, line coding, CRC,
                     multiplexing and communication modes.
-                </p>
+                </td>
 
-                <p class="technology">
-                    Networking • Research
-                </p>
+            </tr>
 
-            </div>
+        </tbody>
 
-        </article>
+    </table>
 
+
+    <section class="project-learning">
+
+        <h2>What I Learned</h2>
+
+        <p>
+            These projects helped me improve my programming,
+            web development, database and networking skills.
+            I also learned how to organise my work and use
+            GitHub to manage my code.
+        </p>
 
     </section>
 
 </main>
 
 
-<footer class="site-footer">
+<footer>
 
     <p>
-        &copy; 2026 Samir KC.
-        Created for CSY1063 Web Development.
+        &copy; 2026 Samir KC |
+        CSY1063 Web Development
     </p>
 
 </footer>
+
 
 </body>
 
