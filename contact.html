@@ -29,7 +29,6 @@
     </nav>
 </header>
 
-
 <main class="contact-page">
 
     <h1>Contact Me</h1>
@@ -38,10 +37,8 @@
         If you would like to contact me, please fill in the form below.
     </p>
 
-
-    <form action="mailto:your@email.com"
-          method="post"
-          enctype="text/plain">
+    <form action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST">
 
         <label for="first-name">
             First Name
@@ -53,7 +50,6 @@
                placeholder="Enter your first name"
                required>
 
-
         <label for="last-name">
             Last Name
         </label>
@@ -63,7 +59,6 @@
                name="last-name"
                placeholder="Enter your last name"
                required>
-
 
         <label for="email">
             Email
@@ -75,7 +70,6 @@
                placeholder="Enter your email"
                required>
 
-
         <label for="message">
             Message
         </label>
@@ -86,6 +80,9 @@
                   placeholder="Write your message..."
                   required></textarea>
 
+        <input type="hidden"
+               name="_subject"
+               value="New Contact Message from Samir KC">
 
         <button type="submit">
             Send Message
@@ -93,8 +90,22 @@
 
     </form>
 
-</main>
+    <section class="contact-details">
+        <h2>My Contact Details</h2>
 
+        <p>
+            <strong>Name:</strong> Samir KC
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:samirkc462@gmail.com">
+                samirkc462@gmail.com
+            </a>
+        </p>
+    </section>
+
+</main>
 
 <footer>
     <p>
